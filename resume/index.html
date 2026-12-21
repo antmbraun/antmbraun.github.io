@@ -156,7 +156,7 @@
     .job-head h3 { font-size: 13pt; }
     .roles { margin: 4px 0 8px; }
     .sub { margin: 10px 0 4px; font-size: 8.5pt; }
-    .job, li, .skills dd, .keep { break-inside: avoid; }
+    li, .skills dd, .keep, .roles { break-inside: avoid; }
     h2, h3, .sub, .job-head, .roles { break-after: avoid; }
   }
 </style>
@@ -218,7 +218,8 @@
         <h2>Leadership</h2>
         <ul>
           <li>Coach aspiring software engineers in Mindbody’s mentoring program.</li>
-          <li>Interview candidates, and onboard and mentor new engineers.</li>
+          <li>Interview engineering candidates, and helped redesign our technical exercise to test practical debugging separately from CS fundamentals.</li>
+          <li>Taught a sister company’s conversion team how I use AI in my work.</li>
           <li>Completed Mindbody’s “Emerging Leaders” program: job coaching, meeting management, presenting, and managing change.</li>
           <li>Former editor of the Mindbody Engineering Blog.</li>
           <li>Have led teams of up to four people.</li>
@@ -241,20 +242,28 @@
         <p class="sub">Growth</p>
         <ul>
           <li>Technical lead for the <a href="https://www.mindbodyonline.com">Mindbody</a> and <a href="https://www.booker.com">Booker</a> marketing sites, the primary lead generators for a $300M/year business. Also build and maintain the <a href="https://www.playlist.com">Playlist</a> corporate site.</li>
+          <li>Built the three variations of a homepage hero test. The winner lifted MQLs 46% and SQLs 67% per visitor (statistically significant across about 73,000 visitors per arm) and now runs in four languages.</li>
           <li>Part of the growth marketing team that increased site conversion rate 17%, MQLs 22%, and closed-won deals 38% (2025 vs. 2024).</li>
           <li>Create conversion rate optimization A/B experiments using Optimizely, including variation development and experiment configuration, monitoring and reporting.</li>
-          <li>Instrument the lead funnel end to end, with form and click events in Tealium that feed attribution and lead routing.</li>
-          <li>Led a page-speed and caching push. Removed jQuery from 90% of pages, fixed layout shifts in the navigation and lead forms, and made ad-tagged and geo-priced pages cacheable. Results: page load (LCP) 21% faster, responsiveness (INP) 18% better, layout shift (CLS) down 93%, and CDN cache hit rate up from 84% to 91%.</li>
-          <li>Built the technical side of Mindbody’s AI search (AEO) program: schema.org structured data, IndexNow, and AI-friendly content features. From January to November 2026, Mindbody’s visibility in AI answers rose from 57% to 83%, and it now ranks first in 55% of them, up from 22%.</li>
+          <li>Led the web side of the AI Concierge and Customized Websites launches. Built the tests that replaced web forms with an AI chat assistant, a site-wide “Chat now” entry point, and two-step, multilingual lead forms.</li>
+          <li>Localized the site into Spanish, French, and Italian, and added Australia/New Zealand pricing tiers.</li>
+          <li>Instrument the funnel end to end in Tealium and keep the data trustworthy: consent-gated tags, bot filtering, regular tag audits, and alerts when lead forms or third-party services fail.</li>
+          <li>Made the site faster by removing jQuery from 90% of pages, fixing layout shifts in the navigation and lead forms, and making ad-tagged and geo-priced pages cacheable. Page load (LCP) improved 21%, responsiveness (INP) 18%, and layout shift (CLS) 93%, and CDN cache hits rose from 84% to 91%.</li>
+          <li>Built the technical side of Mindbody’s AI search (AEO) program: schema.org structured data, IndexNow, and linkable page sections. From January to November 2026, Mindbody’s visibility in AI answers rose from 57% to 83%, and it now ranks first in 55% of them, up from 22%.</li>
         </ul>
 
-        <p class="sub">Platform &amp; developer tooling</p>
+        <p class="sub">AI &amp; developer productivity</p>
         <ul>
-          <li>Built an automated Claude code review that runs on pull requests in 4 repos. It reviewed 190 PRs in its first 8 weeks, using three parallel review passes and a final pass that verifies and ranks findings. Each repo’s review playbook records the team’s fixes and accepted decisions, so the reviewer learns the codebase’s conventions and stops repeating false positives.</li>
-          <li>Built shared CI/CD for 4 sites with GitHub Actions: a preview environment for every PR, parallel Playwright test runs, nightly dependency updates that flag security fixes, and a PR dashboard with Slack digests.</li>
-          <li>Led development of Mindbody’s <a href="https://mindbody.github.io/mktg-web-patterns/">web pattern library</a>, a component system that lets non-technical marketers build their own pages, including accessible tables, carousels, and stat components.</li>
-          <li>Rebuilt the careers site’s job board on the Ashby API, with webhook-driven job syncing, Google job-posting data, and Slack alerts when the feed breaks.</li>
-          <li>Merged 358 pull requests in the last 12 months.</li>
+          <li>Merged 367 pull requests in 2026, up 86% from 2025, and helped the web team raise its output 77% by building AI into how we build, review, and debug.</li>
+          <li>Built an automated Claude code review shared by 4 repos: three parallel review passes, a final pass that verifies and ranks findings, and an automatic loop on draft PRs. It reviewed 190 PRs in its first 8 weeks, and per-repo playbooks of accepted decisions keep it from repeating false positives.</li>
+          <li>Built an AI brand monitor for Reddit, Bluesky, Hacker News, YouTube, and Google Alerts. An LLM filters and ranks mentions and posts about 30 alerts a week to Slack, each with sentiment and a draft reply, within a minute. It catches threads our paid monitoring tool missed.</li>
+        </ul>
+
+        <p class="sub">Platform</p>
+        <ul>
+          <li>Led development of Mindbody’s <a href="https://mindbody.github.io/mktg-web-patterns/">web pattern library</a>, a component system that lets non-technical marketers build their own pages. Recent additions include accessible tables, a video testimonials carousel, and stat components.</li>
+          <li>Rebuilt the careers site’s job board on the Ashby API. It syncs four brands’ job boards through a signed webhook, refuses risky bulk unpublishes, rolls back failed runs, and has over 100 automated tests. The cutover moved all 82 jobs with no broken links.</li>
+          <li>Built shared CI/CD for 4 sites with GitHub Actions: preview environments for every PR, parallel Playwright tests, and nightly dependency updates that flag security fixes.</li>
         </ul>
       </section>
 
