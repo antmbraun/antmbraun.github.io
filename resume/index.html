@@ -175,7 +175,7 @@
 <div class="page">
   <header>
     <h1>Anthony Braun</h1>
-    <p>Full stack growth engineer with 10+ years of experience. I lead web engineering for Mindbody’s B2B acquisition funnel, building and testing the pages that turn visitors into sales leads. I use AI to speed up experimentation and developer workflows. Previously at the Smithsonian and U.S. Army.</p>
+    <p>Full stack growth engineer with 10+ years of experience. I lead web engineering for Mindbody’s B2B acquisition funnel, building and testing the pages that turn visitors into sales leads. I use AI to speed up experimentation and developer workflows. Previously at the Smithsonian and, as a contractor, the U.S. Army.</p>
   </header>
 
   <div class="grid">
@@ -185,12 +185,13 @@
         <br>
         <a href="https://github.com/antmbraun">github.com/antmbraun</a>
         <a href="https://www.linkedin.com/in/anthonybraun/">linkedin.com/in/anthonybraun</a>
+        <a href="https://mindbody.github.io/mktg-web-patterns/">Component library (live)</a>
       </div>
 
       <h2>Skills</h2>
       <dl class="skills">
         <dt>Frontend</dt>
-        <dd>JavaScript, React, HTML/CSS, SASS/SCSS, Twig, accessibility (WCAG)</dd>
+        <dd>JavaScript, HTML/CSS, SASS/SCSS, Twig, accessibility (WCAG, ARIA), React (personal projects)</dd>
         <dt>Backend &amp; platform</dt>
         <dd>PHP, Python, Drupal, REST APIs &amp; webhooks, Composer, Pantheon</dd>
         <dt>Growth &amp; analytics</dt>
@@ -220,7 +221,6 @@
           <li>Coach aspiring software engineers in Mindbody’s mentoring program.</li>
           <li>Interview engineering candidates, and helped redesign our technical exercise to test practical debugging separately from CS fundamentals.</li>
           <li>Taught a sister company’s conversion team how I use AI in my work.</li>
-          <li>Completed Mindbody’s “Emerging Leaders” program: job coaching, meeting management, presenting, and managing change.</li>
           <li>Former editor of the Mindbody Engineering Blog.</li>
           <li>Have led teams of up to four people.</li>
         </ul>
@@ -234,17 +234,14 @@
         <div class="job-head"><h3>Mindbody</h3></div>
         <div class="roles">
           <div class="role"><span class="title">Lead Web Engineer, Growth</span><span class="dates">Feb. 2024 – Present</span></div>
-          <div class="role"><span class="title">Software Engineer IV</span><span class="dates">Feb. 2023 – Feb. 2024</span></div>
-          <div class="role"><span class="title">Software Engineer III</span><span class="dates">Feb. 2020 – Feb. 2023</span></div>
-          <div class="role"><span class="title">Software Engineer II</span><span class="dates">Sep. 2018 – Feb. 2020</span></div>
+          <div class="role"><span class="title">Software Engineer II → III → IV</span><span class="dates">Sep. 2018 – Feb. 2024</span></div>
         </div>
 
         <p class="sub">Growth</p>
         <ul>
-          <li>Technical lead for the <a href="https://www.mindbodyonline.com">Mindbody</a> and <a href="https://www.booker.com">Booker</a> marketing sites, the primary lead generators for a $300M/year business. Also build and maintain the <a href="https://www.playlist.com">Playlist</a> corporate site.</li>
+          <li>Technical lead for the <a href="https://www.mindbodyonline.com">Mindbody</a> and <a href="https://www.booker.com">Booker</a> marketing sites (about 2 million visits a month), the primary lead generators for a $300M/year business. Also build and maintain the <a href="https://www.playlist.com">Playlist</a> corporate site.</li>
           <li>Build A/B experiments in Optimizely across the homepage, landing pages, and lead forms, judged on downstream sales outcomes. In one homepage hero test, the winning variation I built lifted MQLs 46% and SQLs 67% per visitor (statistically significant across about 73,000 visitors per arm); it now runs in four languages.</li>
           <li>Part of the growth marketing team that increased site conversion rate 17%, MQLs 22%, and closed-won deals 38% (2025 vs. 2024).</li>
-          <li>Create conversion rate optimization A/B experiments using Optimizely, including variation development and experiment configuration, monitoring and reporting.</li>
           <li>Built the tests that replaced web forms with an AI chat assistant, a site-wide “Chat now” entry point, and two-step, multilingual lead forms.</li>
           <li>Developed and maintain the site’s lead funnel with Marketo forms, Chili Piper scheduling, and the Spara AI chat assistant.</li>
           <li>Manage the site’s tags in Tealium: analytics and ad-platform events, consent management so tags load only after consent, bot filtering, and regular audits that remove third-party tags we no longer need.</li>
@@ -259,9 +256,10 @@
           <li>Built an AI brand monitor for Reddit, Bluesky, Hacker News, YouTube, and Google Alerts. An LLM filters and ranks mentions and posts about 30 alerts a week to Slack, each with sentiment and a draft reply, within a minute. It catches threads our paid monitoring tool missed.</li>
         </ul>
 
-        <p class="sub">Platform</p>
+        <p class="sub">Components &amp; platform</p>
         <ul>
-          <li>Led development of Mindbody’s <a href="https://mindbody.github.io/mktg-web-patterns/">web pattern library</a>, a component system that lets non-technical marketers build their own pages. Recent additions include accessible tables, a video testimonials carousel, and stat components.</li>
+          <li>Built interactive components in plain JavaScript and CSS: a <a href="https://mindbody.github.io/mktg-web-patterns/master/patterns/02-organisms-video-testimonials-carousel-video-testimonials-carousel/02-organisms-video-testimonials-carousel-video-testimonials-carousel.html">video testimonials carousel</a> with its own scrub bar, captions, and keyboard and touch controls; a <a href="https://mindbody.github.io/mktg-web-patterns/master/patterns/02-organisms-table-table-icons/02-organisms-table-table-icons.html">table</a> that measures its content and switches to cards before its columns run out of room; and <a href="https://mindbody.github.io/mktg-web-patterns/master/patterns/02-organisms-section-interactive-two-section-interactive-two/02-organisms-section-interactive-two-section-interactive-two.html">rotating tabs</a> that follow the ARIA carousel pattern, pausing on hover, focus, or a pause control.</li>
+          <li>Led development of Mindbody’s <a href="https://mindbody.github.io/mktg-web-patterns/">component library</a> with designers; marketers build their own pages from it without engineering. Published the styleguide so design and engineering share one reference.</li>
           <li>Rebuilt the careers site’s job board on the Ashby API. It syncs four brands’ job boards through a signed webhook, refuses risky bulk unpublishes, rolls back failed runs, and has over 100 automated tests. The cutover moved all 82 jobs with no broken links.</li>
           <li>Built shared CI/CD for 4 sites with GitHub Actions: preview environments for every PR, parallel Playwright tests, and nightly dependency updates that flag security fixes.</li>
         </ul>
@@ -277,14 +275,13 @@
           <li>Technical lead on the project to build the official National Zoo website.</li>
           <li>Built the first Smithsonian website to comply with the WCAG 2.0 AA accessibility standard.</li>
           <li>Developed a Drupal <a href="https://github.com/Smithsonian/si_publications">module</a> that integrates with Smithsonian Libraries to automatically publish Smithsonian units’ scientific publications.</li>
-          <li>Built a visitor access system, a daily reporting system for animal care staff, and a collaborative system for tracking the institute’s strategic goals, all in Drupal.</li>
         </ul>
       </section>
 
       <h2>Projects</h2>
       <ul class="projects">
         <li><strong><a href="https://antmbraun.github.io/clay/">Clay</a></strong>: a personal context and permissions layer for AI agents, served over MCP. It syncs my Gmail into a local searchable log, lets agents query it read-only, and records every tool call in an audit log. Python, SQLite.</li>
-        <li><strong><a href="https://github.com/antmbraun/NextGen-BioAgents-Hackathon-2026">FDA 510(k) Submission Assistant</a></strong> (NextGen BioAgents Hackathon 2026, 3rd place, $400 prize): an LLM drafting assistant that turns a medical device company’s notes and specs into a draft FDA submission, with gap analysis, predicate device recommendations, and anticipated reviewer questions.</li>
+        <li><strong><a href="https://github.com/antmbraun/NextGen-BioAgents-Hackathon-2026">FDA 510(k) Submission Assistant</a></strong> (NextGen BioAgents Hackathon 2026, 3rd place): an LLM drafting assistant that turns a medical device company’s notes and specs into a draft FDA submission, with gap analysis, predicate device recommendations, and anticipated reviewer questions.</li>
         <li><strong><a href="https://www.drupal.org/project/scriptfilter">Script Embed Filter</a></strong>: a contributed Drupal module on drupal.org.</li>
       </ul>
     </main>
